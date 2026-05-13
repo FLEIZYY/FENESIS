@@ -1,0 +1,44 @@
+# --- Visual Studio & C++ Build Files ---
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.pdb
+*.user
+*.aps
+*.pch
+*.ipch
+*.tlog
+*.idb
+*.ilk
+*.suo
+*.opensdf
+*.sdf
+*.cache
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.json
+.env
+
+# --- JetBrains IDE (CLion, PyCharm) ---
+.idea/
+cmake-build-*/
+
+# --- VS Code ---
+.vscode/
+
+# --- OS Generated ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
